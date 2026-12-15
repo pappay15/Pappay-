@@ -16,5 +16,5 @@ I build production-minded software where LLMs and ML models are bounded by stric
 * **[Bounded Tool-Calling Agent Loop](#)** — Explicit finite-state tool execution controller with Pydantic argument validation, duplicate-call loop detection, and transient vs. semantic error handling.
 
 ### Connect
-* **LinkedIn:** [linkedin.com/in/your-handle](#)
-* **Email:** your.email@example.com
+* **LinkedIn:**  linkedin.com/in/adeyanju-covenant-28507b30b 
+* **Email:** covenantadeyanju15@gmail.com
